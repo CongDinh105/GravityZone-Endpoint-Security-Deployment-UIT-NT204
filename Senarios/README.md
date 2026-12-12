@@ -206,8 +206,8 @@ Kiểm thử khả năng ngăn chặn các cuộc dò quét cổng (Port Scan) v
 ### Môi trường
 
 * Hai máy ảo:
-  * Nạn nhân: Windows 10 (IP 192.168.1.10) 
-  * Máy tấn công: Kali Linux (IP 192.168.1.20).
+  * Nạn nhân: Windows 10 (IP 192.168.192.10) 
+  * Máy tấn công: Kali Linux (IP 192.168.192.99).
 * Cả hai máy nằm trong cùng mạng LAN.
 * Agent: Bitdefender Endpoint Security Tools đầy đủ module.
 * Policy: Kích hoạt Firewall và Network Attack Defense.
@@ -233,7 +233,7 @@ Kiểm thử khả năng ngăn chặn các cuộc dò quét cổng (Port Scan) v
 
 **Bước 2: Kiểm thử Ping**
 
-* Từ máy tấn công chạy `ping 192.168.1.10 -t`.
+* Từ máy tấn công chạy `ping 192.168.192.10 -t`.
 
 **Bước 3: Kiểm thử cổng 3389**
 
@@ -343,7 +343,7 @@ Kiểm thử khả năng phát hiện và chặn tấn công mạng (brute-force
 * Từ máy tấn công chạy:
 
 ```sh
-hydra -l testuser -P wordlist.txt ssh://<IP Ubuntu Server>
+hydra -l testuser -P wordlist.txt ssh://192.168.194.10
 ```
 
 **Bước 3: Quan sát phản ứng**
