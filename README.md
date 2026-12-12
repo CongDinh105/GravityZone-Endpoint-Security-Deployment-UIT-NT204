@@ -1,0 +1,1 @@
+![](./gallery/DeploymentModelDiagram.drawio.svg)
