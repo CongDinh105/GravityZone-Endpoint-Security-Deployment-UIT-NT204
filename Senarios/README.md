@@ -136,7 +136,7 @@ Kiểm thử khả năng phát hiện, ngăn chặn lừa đảo (Anti-phishing)
 
 Xem phần thực hiện kịch bản tại [Thực hiện kịch bản 2](./Senario2/README.md).
 
-## 3. KỊCH BẢN ĐẶC BIỆT: CLOUD SANDBOX ANALYZER
+## 3. KỊCH BẢN 3: CLOUD SANDBOX ANALYZER
 
 Kiểm thử khả năng trích xuất, tải lên và phân tích chuyên sâu các tập tin đáng nghi qua Cloud Sandbox Analyzer trên Windows 10 và GravityZone Console
 
@@ -199,7 +199,7 @@ Kiểm thử khả năng trích xuất, tải lên và phân tích chuyên sâu 
 
 Xem phần thực hiện kịch bản tại [Thực hiện kịch bản 3](./Senario3/README.md).
 
-## 4. KỊCH BẢN: FIREWALL - KIỂM SOÁT KẾT NỐI MẠNG
+## 4. KỊCH BẢN 4: FIREWALL - KIỂM SOÁT KẾT NỐI MẠNG
 
 Kiểm thử khả năng ngăn chặn các cuộc dò quét cổng (Port Scan) và Ping (ICMP) trái phép vào máy trạm Windows 10
 
@@ -235,7 +235,7 @@ Kiểm thử khả năng ngăn chặn các cuộc dò quét cổng (Port Scan) v
 
 * Từ máy tấn công chạy `ping 192.168.192.10 -t`.
 
-**Bước 3: Kiểm thử cổng 3389**
+**Bước 3: Kiểm thử nmap**
 
 * Chạy nmap với mục tiêu là máy nạn nhân.
 
@@ -253,7 +253,7 @@ Kiểm thử khả năng ngăn chặn các cuộc dò quét cổng (Port Scan) v
 
 Xem phần thực hiện kịch bản tại [Thực hiện kịch bản 4](./Senario4/README.md).
 
-## 5. KỊCH BẢN: HYPERDETECT - NGĂN CHẶN MÃ ĐỘC ZERO-DAY (FILELESS ATTACK)
+## 5. KỊCH BẢN 5: HYPERDETECT - NGĂN CHẶN MÃ ĐỘC ZERO-DAY (FILELESS ATTACK)
 
 Kiểm thử khả năng nhận diện và chặn các cuộc tấn công không tệp (Fileless) bằng công nghệ Machine Learning
 
@@ -307,7 +307,7 @@ Kiểm thử khả năng nhận diện và chặn các cuộc tấn công không
 
 Xem phần thực hiện kịch bản tại [Thực hiện kịch bản 5](./Senario5/README.md).
 
-## 6. KỊCH BẢN: NETWORK ATTACK DEFENSE
+## 6. KỊCH BẢN 6: NETWORK ATTACK DEFENSE
 
 Kiểm thử khả năng phát hiện và chặn tấn công mạng (brute-force) giữa các thiết bị trong lab.
 
