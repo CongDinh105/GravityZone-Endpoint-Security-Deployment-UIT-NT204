@@ -39,11 +39,7 @@ End Sub
 
 ## Sử dụng file và quan sát phản ứng trên GravityZone Console
 
-Vì lý do an toàn của máy và tài chính, file sẽ dùng cách 2 để thực hiện
-
-* Chạy file malware bằng cách nhấn đúp:
-
-![alt text](../../gallery/S4.png)
+Vì lý do an toàn của máy và tài chính, file sẽ phân tích bằng manual upload thẳng lên chỗ sandbox analyzer của console
 
 Sandbox analyzer
 
