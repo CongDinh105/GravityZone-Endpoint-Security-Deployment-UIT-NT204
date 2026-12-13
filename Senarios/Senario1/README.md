@@ -1,4 +1,4 @@
-<img width="499" height="264" alt="image" src="https://github.com/user-attachments/assets/9b750ab5-b699-4d21-b01c-8b4db21bee9a" /><img width="1280" height="707" alt="image" src="https://github.com/user-attachments/assets/eacbe375-245f-4c33-bc7f-ec366c7da549" /># THỰC HIỆN KỊCH BẢN 1: RANSOMWARE MITIGATION
+# THỰC HIỆN KỊCH BẢN 1: RANSOMWARE MITIGATION
 
 Xem lại [Kịch bản 1](../README.md#1-kịch-bản-1-ransomware-mitigation ) nếu cần.
 
