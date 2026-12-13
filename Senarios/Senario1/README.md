@@ -1,73 +1,69 @@
-# THỰC HIỆN KỊCH BẢN 1: RANSOMWARE MITIGATION
+<img width="499" height="264" alt="image" src="https://github.com/user-attachments/assets/9b750ab5-b699-4d21-b01c-8b4db21bee9a" /><img width="1280" height="707" alt="image" src="https://github.com/user-attachments/assets/eacbe375-245f-4c33-bc7f-ec366c7da549" /># THỰC HIỆN KỊCH BẢN 1: RANSOMWARE MITIGATION
 
 Xem lại [Kịch bản 1](../README.md#1-kịch-bản-1-ransomware-mitigation ) nếu cần.
 
 ## Kiểm tra môi trường
 
-* Máy Attacker sẵn sàng, có IP đúng:
+* Máy thử nghiệm đã cài `BEST`:
 
-![](../../gallery/2026-12-12_23-14.png)
-
-* Máy Victim đã cài `BEST`:
-
-![alt text](../../gallery/2026-12-12_23-15.png)
+![alt text](../../gallery/R1.png)
 
 Firewall mặc định đã tắt. Firewall của `BEST` đã ở trạng thái `On`.
 
-* Máy Victim đã xuất hiện trên GravityZone Console với IP đúng:
+* Máy thử nghiệm đã xuất hiện trên GravityZone Console với IP đúng:
 
-![alt text](../../gallery/2026-12-12_23-17.png)
+![alt text](../../gallery/R2.png)
 
 * Policy:
 
-![alt text](../../gallery/2026-12-10_21-23.png)
+![alt text](../../gallery/R3.png)
 
-Bật Block port scan.
+## Các phần cần chuẩn bị
 
-![alt text](../../gallery/2026-12-10_21-35.png)
+* Một file malware(vì lý do an toàn đã chọn file từ malwarebazaar):
 
-Incomming ICMP chuyển thành Deny.
+![alt text](../../gallery/R4.png)
 
-## Thực hiện: Chống ping
+* Các file mẫu:
 
-* Từ máy Attacker, thực hiện ping đến Victim:
+![alt text](../../gallery/R5.png)
 
-![alt text](../../gallery/2026-12-12_23-29.png)
+* mã hash của các file mẫu trước khi thực hiện:
 
-→ Không thể ping được → Firewall chặn thành công.
+![alt text](../../gallery/R6.png)
 
-## Thực hiện: Chống dò quét cổng
+## Thực thi file malware, quan sát phản ứng trên agent và GravityZone Console
 
-* Trên máy Attacker, chạy:
+* Chạy file malware bằng cách nhấn đúp:
 
-```shell
-sudo nmap -sS -T3 -p 1-1000 192.168.192.20
-```
+![alt text](../../gallery/R7.png)
 
-![alt text](../../gallery/2026-12-12_23-32.png)
+* Kiểm tra agent:
 
-* Kiểm tra Victim
+Trên app BEST, xuất hiện Event phát hiện và chặn.
 
-![alt text](../../gallery/2026-12-12_23-33.png)
+![alt text](../../gallery/R8.png)
 
-Trên app BEST, xuất hiện Event phát hiện và chặn dò quét cổng. Event xuất hiện ở thời điểm 10:55 PM đúng với giờ trên máy chứng minh phát hiện và chặn thành công.
+* Kiểm tra trên GravityZone Console - Phần 1 - 5:
 
-* Kiểm tra trên GravityZone Console:
+Phần này trên video demo bị sai vì đáng lẽ phải kiểm tra trên all incidents chứ không phải assigned to you
 
-Tạo 1 report mới với Type `Firewall Activity`:
+![alt text](../../gallery/R9.png)
 
-![alt text](../../gallery/2026-12-12_23-38.png)
+* Kiểm tra khả năng khôi phục bằng mã hash:
 
-Report có thông tin chặn dò quét cổng trên endpoint Victim, với IP đúng với IP của Attacker.
+![alt text](../../gallery/R10.png)
 
-* Kiểm tra máy Attacker
-
-![alt text](../../gallery/2026-12-12_23-44.png)
-
-Dò quét cổng thất bại.
+![alt text](../../gallery/R11.png)
 
 ## Đánh giá kết quả
 
-Nói chung là đạt. Chi tiết chưa biết viết gì.
+* Phát hiện hành vi mã hóa
+
+* Process bị terminate
+
+* Files không bị mã hóa
+
+* Có Incident xuất hiện
 
 Chi tiết hơn, xem [Video demo](Link đến Drive. Chưa gắn vì chưa giới hạn quyền truy cập).
