@@ -25,6 +25,8 @@ Firewall mặc định đã tắt. Firewall của `BEST` đã ở trạng t
 * Một file thực thi mới/lạ hoặc tài liệu Macro .docm, .xlsm thử nghiệm
 
 Cá nhân tôi tạo file .docm có Module của file TestSandbox.docm:
+
+```vb
 Sub AutoOpen()
     Dim shellObj As Object
     Set shellObj = CreateObject("WScript.Shell")
@@ -36,6 +38,7 @@ Sub AutoOpen()
           "reg add HKCU\Software\MalwareTest /v Status /t REG_SZ /d Infected /f"""
     shellObj.Run cmd, 0, False
 End Sub
+```
 
 ## Sử dụng file và quan sát phản ứng trên GravityZone Console
 
