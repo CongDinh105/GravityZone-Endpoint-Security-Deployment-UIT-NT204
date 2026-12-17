@@ -68,6 +68,6 @@ Dò quét cổng thất bại.
 
 ## Đánh giá kết quả
 
-Nói chung là đạt. Chi tiết chưa biết viết gì.
+Hoàn thành những kết quả mong đợi của Kịch bản 4.
 
 Chi tiết hơn, xem [Video demo](Link đến Drive. Chưa gắn vì chưa giới hạn quyền truy cập).
