@@ -1,6 +1,6 @@
 # THỰC HIỆN KỊCH BẢN 2: WEB PROTECTION & CONTENT CONTROL
 
-Xem lại [Kịch bản 2](../README.md) nếu cần.
+Xem lại [Kịch bản 2](../README.md#2-kịch-bản-2-bảo-vệ-web-anti-phishing-web-threat-protection-web-access-control) nếu cần.
 
 ## Kiểm tra môi trường
 

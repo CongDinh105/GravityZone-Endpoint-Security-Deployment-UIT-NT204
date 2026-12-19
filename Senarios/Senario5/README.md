@@ -1,6 +1,6 @@
 # THỰC HIỆN KỊCH BẢN 5: HYPERDETECT & FILELESS ATTACK
 
-Xem lại [Kịch bản 5](../README.md) nếu cần.
+Xem lại [Kịch bản 5](../README.md#5-kịch-bản-5-hyperdetect---ngăn-chặn-mã-độc-zero-day-fileless-attack) nếu cần.
 
 ## Kiểm tra môi trường
 
