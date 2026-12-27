@@ -20,3 +20,7 @@ Xem tại [Triển khai hệ thống](./SystemDeployment/README.md).
 ## 3. Xây dựng và triển khai các kịch bản kiểm thử
 
 Xem tại [Xây dựng và triển khai các kịch bản kiểm thử](./Senarios/README.md).
+
+## 4. Phần mở rộng: Tìm hiểu các tính năng trong hệ sinh thái của GravityZone
+
+Xem tại [Triển khai GravityZone + Splunk](./Extend/README.md)
